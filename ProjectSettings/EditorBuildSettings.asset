@@ -15,7 +15,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Loading2.unity
     guid: 859a88871e2d4384b8432123e75c158a
   - enabled: 1
-    path: Assets/Scenes/Main Game/Game 1/Game1.unity
+    path: Assets/Scenes/Main Game/Executive Office/Executive Office.unity
     guid: 415b4eade25eefb4091301ebfe47915d
   - enabled: 1
     path: Assets/Scenes/Game4.unity
@@ -23,3 +23,4 @@ EditorBuildSettings:
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: c870025e6d8f4a64984af51e3478fdc8, type: 2}
     com.unity.localization.settings: {fileID: 11400000, guid: 6329ad5821515834db6b1ad9a91535c2, type: 2}
+  m_UseUCBPForAssetBundles: 0
